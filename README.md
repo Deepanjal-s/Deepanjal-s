@@ -10,6 +10,7 @@ I build web applications and explore backend systems through practical projects.
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
+| [big-oh-no](https://github.com/Deepanjal-s/big-oh-no) | A zero-dependency test library that catches accidentally quadratic code by measuring how running time grows, not raw milliseconds | TypeScript, Vitest, Jest |
 | [WDC Learning Portal](https://github.com/Deepanjal-s/wdc-learning-portal) | Student learning roadmaps, progress tracking, authentication, and recruitment workflows | React, Node.js, Express, MongoDB |
 | [Street Vendor Platform](https://github.com/Deepanjal-s/street-vendor-react) | Food ordering with customer, vendor, and delivery-partner workflows | React, Node.js, Express, MongoDB |
 | [Vehicle Tracking](https://github.com/Deepanjal-s/vehicle-tracking-backend) · [Flutter client](https://github.com/Deepanjal-s/vehicle-tracking-flutter) | GPS ingestion, assigned vehicles, location history, and a map dashboard | Python, FastAPI, PostgreSQL, MQTT, Flutter |
@@ -17,6 +18,11 @@ I build web applications and explore backend systems through practical projects.
 | [Raktkoshika](https://github.com/Deepanjal-s/raktkoshika) | Multilingual blood-request coordination demo using synthetic records; not a live medical service | React, TypeScript |
 
 See each repository for setup instructions, implementation details, and current limitations.
+
+## Engineering notebook
+
+[My GitHub Resolve](https://github.com/Deepanjal-s/My-github-Resolve) records the bugs I investigate and the
+experiments I run, with case studies explaining how each bug was reproduced, why it happened, and what verified the fix.
 
 ## Problem solving & fundamentals
 
