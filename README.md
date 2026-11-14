@@ -10,6 +10,7 @@ I build web applications and explore backend systems through practical projects.
 
 | Project | What it explores | Technologies |
 | --- | --- | --- |
+| [memory-recall-bench](https://github.com/Deepanjal-s/memory-recall-bench) | An offline eval harness that measures whether a chat-memory layer keeps the facts it will need, at each context budget | Python, LLM evaluation |
 | [big-oh-no](https://github.com/Deepanjal-s/big-oh-no) | A zero-dependency test library that catches accidentally quadratic code by measuring how running time grows, not raw milliseconds | TypeScript, Vitest, Jest |
 | [WDC Learning Portal](https://github.com/Deepanjal-s/wdc-learning-portal) | Student learning roadmaps, progress tracking, authentication, and recruitment workflows | React, Node.js, Express, MongoDB |
 | [Street Vendor Platform](https://github.com/Deepanjal-s/street-vendor-react) | Food ordering with customer, vendor, and delivery-partner workflows | React, Node.js, Express, MongoDB |
