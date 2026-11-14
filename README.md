@@ -24,6 +24,9 @@ See each repository for setup instructions, implementation details, and current 
 [My GitHub Resolve](https://github.com/Deepanjal-s/My-github-Resolve) records the bugs I investigate and the
 experiments I run, with case studies explaining how each bug was reproduced, why it happened, and what verified the fix.
 
+On Kaggle: [The AI pay penalty that isn't](https://www.kaggle.com/code/deepanjalshukla95/the-ai-pay-penalty-that-isnt),
+which shows that the lower pay of daily AI users in the 2025 Stack Overflow survey reverses once you compare developers within the same country.
+
 ## Problem solving & fundamentals
 
 - [LeetCode solutions](https://github.com/Deepanjal-s/leetcode-solutions): C/C++ practice, with a goal of completing NeetCode 150.
