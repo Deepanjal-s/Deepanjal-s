@@ -1,47 +1,53 @@
 # Hi, I'm Deepanjal Shukla 👋
 
-**B.Tech Computer Science & Engineering · NIT Sikkim**
+**B.Tech Computer Science & Engineering · National Institute of Technology, Sikkim**
 
-I build web applications and explore backend systems through practical projects. My work includes learning platforms, local food ordering, vehicle tracking, and interactive educational tools. Alongside development, I practise data structures and algorithms in C/C++.
+I build full-stack applications, developer tools, and practical AI experiments. My work ranges from backend systems and real-time vehicle tracking to retrieval-augmented generation, chat-memory evaluation, and interactive learning platforms.
 
-[Portfolio](https://portfolio-alpha-nine-0b6a1mvm9h.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deepanjal-shukla/)
+[Portfolio](https://portfolio-alpha-nine-0b6a1mvm9h.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deepanjal-shukla/) · [Email](mailto:deepanjalshukla95@gmail.com)
 
-## Selected projects
+## Featured projects
 
-| Project | What it explores | Technologies |
+| Project | What I built | Technologies |
 | --- | --- | --- |
-| [memory-recall-bench](https://github.com/Deepanjal-s/memory-recall-bench) | An offline eval harness that measures whether a chat-memory layer keeps the facts it will need, at each context budget | Python, LLM evaluation |
-| [big-oh-no](https://github.com/Deepanjal-s/big-oh-no) | A zero-dependency test library that catches accidentally quadratic code by measuring how running time grows, not raw milliseconds | TypeScript, Vitest, Jest |
-| [WDC Learning Portal](https://github.com/Deepanjal-s/wdc-learning-portal) | Student learning roadmaps, progress tracking, authentication, and recruitment workflows | React, Node.js, Express, MongoDB |
-| [Street Vendor Platform](https://github.com/Deepanjal-s/street-vendor-react) | Food ordering with customer, vendor, and delivery-partner workflows | React, Node.js, Express, MongoDB |
-| [Vehicle Tracking](https://github.com/Deepanjal-s/vehicle-tracking-backend) · [Flutter client](https://github.com/Deepanjal-s/vehicle-tracking-flutter) | GPS ingestion, assigned vehicles, location history, and a map dashboard | Python, FastAPI, PostgreSQL, MQTT, Flutter |
-| [HTML Interactive Learning](https://github.com/Deepanjal-s/html_interactive_learning) | Browser-based classroom activities and an activity catalog | HTML, CSS, JavaScript |
-| [Raktkoshika](https://github.com/Deepanjal-s/raktkoshika) | Multilingual blood-request coordination demo using synthetic records; not a live medical service | React, TypeScript |
+| [memory-recall-bench](https://github.com/Deepanjal-s/memory-recall-bench) | An offline evaluation harness for measuring whether chat-memory systems retain facts across context budgets | Python, LLMs |
+| [big-oh-no](https://github.com/Deepanjal-s/big-oh-no) | A zero-dependency TypeScript library that detects potentially quadratic behavior using running-time growth rather than raw milliseconds | TypeScript |
+| [Saarthi](https://github.com/Deepanjal-s/saarthi-personal-ai-agent) | A personal AI agent experiment designed for memory and local-first assistance | TypeScript, AI |
+| [DocuMind](https://github.com/Deepanjal-s/documind-rag-study-assistant) | A study assistant using retrieval-augmented generation to work with document content | Python, RAG |
+| [WDC Learning Portal](https://github.com/Deepanjal-s/wdc-learning-portal) | Learning roadmaps, progress tracking, authentication, and recruitment workflows | React, Node.js, Express, MongoDB |
+| [Street Vendor Platform](https://github.com/Deepanjal-s/street-vendor-react) | Customer, vendor, and delivery workflows for local food ordering | React, Node.js, Express, MongoDB |
+| [Vehicle Tracking](https://github.com/Deepanjal-s/vehicle-tracking-backend) · [Flutter client](https://github.com/Deepanjal-s/vehicle-tracking-flutter) | GPS data ingestion, vehicle assignment, and location tracking | Backend, Flutter, Maps |
 
-See each repository for setup instructions, implementation details, and current limitations.
+Each repository includes implementation details, setup instructions, and known limitations where available.
 
 ## Engineering notebook
 
-[My GitHub Resolve](https://github.com/Deepanjal-s/My-github-Resolve) records the bugs I investigate and the
-experiments I run, with case studies explaining how each bug was reproduced, why it happened, and what verified the fix.
+- [My GitHub Resolve](https://github.com/Deepanjal-s/My-github-Resolve): a collection of bugs investigated, experiments run, and fixes verified with reproducible evidence.
+- [The AI pay penalty that isn't](https://www.kaggle.com/code/deepanjalshukla95/the-ai-pay-penalty-that-isnt): an analysis showing that the apparent relationship between daily AI use and pay disappears after comparing developers within the same country.
 
-On Kaggle: [The AI pay penalty that isn't](https://www.kaggle.com/code/deepanjalshukla95/the-ai-pay-penalty-that-isnt),
-which shows that the lower pay of daily AI users in the 2025 Stack Overflow survey reverses once you compare developers within the same country.
+## Problem solving
 
-## Problem solving & fundamentals
+- [LeetCode solutions](https://github.com/Deepanjal-s/leetcode-solutions): C/C++ solutions as I progress toward the NeetCode 150.
+- Continuously strengthening data structures, algorithms, operating systems, databases, and computer networks.
 
-- [LeetCode solutions](https://github.com/Deepanjal-s/leetcode-solutions): C/C++ practice, with a goal of completing NeetCode 150.
-- Strengthening data structures, algorithms, and core computer science alongside my degree.
-- Continuing to learn full-stack development through React, Node.js, and database-backed applications.
+## Tech I use
 
-## Smaller React projects
+**Languages:** C, C++, Python, JavaScript, TypeScript, Dart  
+**Frontend:** React, HTML, CSS, Flutter  
+**Backend:** Node.js, Express  
+**Databases:** MongoDB, SQL  
+**Tools & concepts:** Git, REST APIs, retrieval-augmented generation, developer tooling
 
-[Tenzies](https://github.com/Deepanjal-s/tenzies-react) · [Assembly: Endgame](https://github.com/Deepanjal-s/assembly-endgame)
+## Smaller projects
 
-These projects explore component design, state management, event handling, and interactive interfaces.
+- [Tenzies](https://github.com/Deepanjal-s/tenzies-react)
+- [Assembly: Endgame](https://github.com/Deepanjal-s/assembly-endgame)
+- [HTML Interactive Learning](https://github.com/Deepanjal-s/html_interactive_learning)
+
+These projects explore component design, state management, event handling, maps, and browser-based learning.
 
 ## Beyond code
 
-I also enjoy photography and storytelling.
+I enjoy photography and storytelling. I’m open to discussing projects, research, and opportunities to build useful software.
 
-For project discussions and collaboration, connect with me on [LinkedIn](https://www.linkedin.com/in/deepanjal-shukla/).
+[Portfolio](https://portfolio-alpha-nine-0b6a1mvm9h.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deepanjal-shukla/)
