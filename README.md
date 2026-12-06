@@ -12,13 +12,18 @@ I build full-stack applications, developer tools, and practical AI experiments. 
 | --- | --- | --- |
 | [memory-recall-bench](https://github.com/Deepanjal-s/memory-recall-bench) | An offline evaluation harness for measuring whether chat-memory systems retain facts across context budgets | Python, LLMs |
 | [big-oh-no](https://github.com/Deepanjal-s/big-oh-no) | A zero-dependency TypeScript library that detects potentially quadratic behavior using running-time growth rather than raw milliseconds | TypeScript |
-| [Saarthi](https://github.com/Deepanjal-s/saarthi-personal-ai-agent) | A personal AI agent experiment designed for memory and local-first assistance | TypeScript, AI |
+| [AI Chat Memory](https://github.com/Deepanjal-s/ai-chat-memory) | Self-hosted chat archive with cited answers, hybrid retrieval and documented evaluation trade-offs | TypeScript, PostgreSQL, RAG |
+| [Saarthi](https://github.com/Deepanjal-s/saarthi-personal-ai-agent) | A personal AI agent experiment designed for memory and local-first assistance | Python, SQLite, Gemini |
 | [DocuMind](https://github.com/Deepanjal-s/documind-rag-study-assistant) | A study assistant using retrieval-augmented generation to work with document content | Python, RAG |
 | [WDC Learning Portal](https://github.com/Deepanjal-s/wdc-learning-portal) | Learning roadmaps, progress tracking, authentication, and recruitment workflows | React, Node.js, Express, MongoDB |
 | [Street Vendor Platform](https://github.com/Deepanjal-s/street-vendor-react) | Customer, vendor, and delivery workflows for local food ordering | React, Node.js, Express, MongoDB |
 | [Vehicle Tracking](https://github.com/Deepanjal-s/vehicle-tracking-backend) · [Flutter client](https://github.com/Deepanjal-s/vehicle-tracking-flutter) | GPS data ingestion, vehicle assignment, and location tracking | Backend, Flutter, Maps |
 
 Each repository includes implementation details, setup instructions, and known limitations where available.
+
+## Project enquiries
+
+I can discuss scoped full-stack development, REST API integrations, backend debugging, and document-search prototypes. For enquiries, share the problem, existing stack, expected deliverable and timeline via [LinkedIn](https://www.linkedin.com/in/deepanjal-shukla/). Project availability and scope are agreed individually.
 
 ## Engineering notebook
 
