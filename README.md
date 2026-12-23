@@ -18,20 +18,6 @@ My way of working is simple: I try things and make them work. Then I measure the
 
 My name, Deepanjal (दीपांजल), comes from *deep*, a lamp, and *anjali*, an offering. Away from the keyboard I'm usually chasing light with a camera in the hills of Sikkim.
 
-<a href="https://www.linkedin.com/in/deepanjal-shukla"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-experience-dark.svg"><img src="assets/sec-experience-light.svg" alt="Experience and leadership"></picture></a>
-
-- **Software Development Intern, [Pragament](https://github.com/Pragament)** · Dec 2026 to present  
-  School web apps and a student sign-in service on Express and Supabase.
-- **Backend and Integrations Intern, AASIOM Technologies** · Oct 2026 to Apr 2027  
-  APIs and integrations for client projects.
-- **UI/UX and Tech Member, Web Development Cell, NIT Sikkim** · 2025 to present  
-  Designed the alumni page in Figma and shipped its card animations on the official site. Now mentoring two juniors through WDC selection rounds.
-- **Volunteer, Training and Placement Cell, NIT Sikkim** · 2026 to present  
-  Reaching out to companies to bring placement and internship drives to campus.
-- **Class Representative, B.Tech CSE, NIT Sikkim**
-
-**Recognition:** 1st place, Internal Smart India Hackathon · 2nd position, AlgoUniversity Fellowship · 2nd place, Udgam photography competition
-
 <a href="https://github.com/Deepanjal-s/My-github-Resolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-highlights-dark.svg"><img src="assets/sec-highlights-light.svg" alt="Highlights"></picture></a>
 
 <p align="center">
@@ -40,6 +26,20 @@ My name, Deepanjal (दीपांजल), comes from *deep*, a lamp, and *anja
   <a href="https://github.com/mealie-recipes/mealie/pull/9164"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hl-mealie-dark.svg"><img src="assets/hl-mealie-light.svg" width="24%" alt="Merged: accessible labels for ingredient and shopping-list checkboxes in Mealie, pull request 9164"></picture></a>
   <a href="https://github.com/arktypeio/arktype/commit/c4cab7a0e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hl-arktype-dark.svg"><img src="assets/hl-arktype-light.svg" width="24%" alt="Landed: ISO-date validation fix, co-authored, shipped in ArkType 3.0 pre-releases, issue 1726"></picture></a>
 </p>
+
+<a href="https://www.linkedin.com/in/deepanjal-shukla"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-experience-dark.svg"><img src="assets/sec-experience-light.svg" alt="Experience and leadership"></picture></a>
+
+- **Software Development Intern, [Pragament](https://github.com/Pragament)** · Dec 2026 to present  
+  Working on the multi-school student sign-in (SSO) server on Express and Supabase, and the school apps on technikh.com: LevelUp quizzes, HTML Studio, Library, Teacher Diary and OMR.
+- **Backend and Integrations Intern, AASIOM Technologies** · Oct 2026 to Apr 2027  
+  Backends, databases and deployments for client projects, including taking a client's online store live.
+- **UI/UX and Tech Member, Web Development Cell, NIT Sikkim** · 2025 to present  
+  Designed the alumni page in Figma and shipped its card animations on the official site. Now mentoring two juniors through WDC selection rounds.
+- **Volunteer, Training and Placement Cell, NIT Sikkim** · 2026 to present  
+  Reaching out to companies to bring placement and internship drives to campus.
+- **Class Representative, B.Tech CSE, NIT Sikkim**
+
+**Recognition:** 1st place, Internal Smart India Hackathon · 2nd position, AlgoUniversity Fellowship · 2nd place, Udgam photography competition
 
 <a href="https://github.com/Deepanjal-s?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-projects-dark.svg"><img src="assets/sec-projects-light.svg" alt="Projects"></picture></a>
 
