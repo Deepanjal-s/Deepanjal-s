@@ -113,8 +113,9 @@ def render(s):
     peak = max(totals) if totals else 0
     X0, X1, BASE, TOP = 400, 1150, 286, 96
     step = (X1 - X0) / max(len(totals) - 1, 1)
-    scale = (BASE - TOP) / max(peak, 1)
-    pts = [(X0 + i * step, BASE - t * scale) for i, t in enumerate(totals)]
+    # square-root heights: one huge week should not flatten the rest of the year
+    scale = (BASE - TOP) / max(peak, 1) ** .5
+    pts = [(X0 + i * step, BASE - t ** .5 * scale) for i, t in enumerate(totals)]
 
     rnd = random.Random(len(days))
     out = [f'<rect width="{W}" height="{H}" rx="22" fill="url(#panel)"/>',
@@ -161,6 +162,7 @@ def render(s):
         out.append(text("mono5", lab, 10.5, cx + 1, cy + 24, MUTED, 1, "start", 1.4))
     out.append(f'<line x1="372" y1="40" x2="372" y2="{H - 40}" stroke="#2A3762"/>')
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y").lstrip("0").upper()
+    out.append(text("mono5", "WEEKLY CONTRIBUTIONS  ·  SQUARE-ROOT HEIGHT", 10.5, X0, H - 22, MUTED, .8, "start", 1.2))
     out.append(text("mono5", f"REDRAWN DAILY BY GITHUB ACTIONS  ·  {stamp}", 10.5, X1, H - 22, MUTED, .8, "end", 1.2))
 
     defs = f'''<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111A3A"/><stop offset="1" stop-color="#0A1027"/></linearGradient>
