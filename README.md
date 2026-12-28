@@ -31,7 +31,7 @@ My name, Deepanjal (दीपांजल), comes from *deep*, a lamp, and *anja
 
 - **Software Development Intern, [Pragament](https://github.com/Pragament)** · Dec 2026 to present  
   Working on the multi-school student sign-in (SSO) server on Express and Supabase, and the school apps on technikh.com: LevelUp quizzes, HTML Studio, Library, Teacher Diary and OMR.
-- **Backend and Integrations Intern, AASIOM Technologies** · Oct 2026 to Apr 2027  
+- **Full Stack Development Intern, AASIOM Technologies** · Oct 2026 to present  
   Backends, databases and deployments for client projects, including taking a client's online store live.
 - **UI/UX and Tech Member, Web Development Cell, NIT Sikkim** · 2025 to present  
   Designed the alumni page in Figma and shipped its card animations on the official site. Now mentoring two juniors through WDC selection rounds.
